@@ -3,9 +3,12 @@
 ```
 {
     "name": "Lights",
-    "type": "relay",
-    "category": "LIGHTBULB",
-    "pin": "10",
+    "accessory": {
+        "category": "LIGHTBULB",
+    }
+    "component": {
+        "type": "relay",
+    },
 }
 ```
 
