@@ -14,7 +14,7 @@ Paste the code:
 
 ```
 [Unit]
-Description=Home Automation with Node Js
+Description=HomePi Service
 After=syslog.target network-online.target
 
 [Service]
